@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+aside {
+  width: 320px;
+
+  margin: 30px;
+  padding: 20px;
+
+  background: #fff3e0;
+  border: 3px solid #fb8c00;
+}
+
+h2 {
+  margin-top: 0;
+  padding-bottom: 10px;
+
+  border-bottom: 2px solid #ffcc80;
+}
+
+h3 {
+  margin-top: 25px;
+}
+
+ul {
+  margin-bottom: 0;
+}
